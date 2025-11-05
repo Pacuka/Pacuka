@@ -1,78 +1,99 @@
-# 👋 Hey there, I'm **Pacuka**
-
-Welcome to my corner of GitHub!  
-I'm a student, Linux enthusiast, and indie developer from **Hungary 🇭🇺**, passionate about **Android modding**, **custom ROMs**, and building practical open-source tools.  
-I enjoy turning ideas into real, working software — simple, efficient, and fun.
-
----
-
-## 🚀 About Me
-- 🧠 I love experimenting with **Android systems**, **server setups**, and **automation**  
-- 💻 Comfortable with **Python**, **JavaScript**, **Dart**, and **Bash**  
-- 🐧 Running **Arch Linux** and mini home servers  
-- 🧰 Often work on tools related to **networking**, **file management**, and **custom Android ROMs**  
-- 🎧 Music, design, and tech are what keep me inspired
-- 🌐 In my free time, I love translating
-
----
-
-## ⚙️ Tech Stack
-
-| Category | Tools |
-|-----------|--------|
-| **Languages** | Python, JavaScript, Dart, HTML, CSS, Bash |
-| **Platforms** | Android, Linux, Web |
-| **Frameworks / Tools** | Flutter, Node.js, Docker, Git, Caddy, VS Code |
-| **Special Interests** | ROM Development, Web Design, Server Management |
-
----
-
-## 🗣️ Translation Work
-
-Besides development, I’m also an active **translator and proofreader** for various open-source projects and applications.  
-I contribute to improving localization and accessibility in several well-known projects such as:
-
-- 🧩 **AdGuard Applications**  
-- ⚙️ **SD Maid SE**
-- 🌽 **Stardew Valley Wiki**
-- 🪄 **Modrinth Platform**  
-- 🧱 **Minecraft** & **Minecraft Launcher**  
-- 🌊 **Subnautica: Nitrox Multiplayer mod**
-
-Mainly translating from **English → Hungarian (native)**.  
-I enjoy helping software reach more people by making it understandable in their own language, while keeping accuracy and tone consistent.
-
----
-
-## 🌟 Featured Projects
-
-| Project | Description | Tech |
-|----------|--------------|------|
-| [**AlphaDroid**](https://github.com/Pacuka/AlphaDroid) | Custom Android ROM focused on performance, clean UI & stability | Android, Linux |
-| [**LucaMail-PacalMail**](https://github.com/Pacuka/LucaMail-PacalMail) | (WIP) Cross-platform, modern open-source email client | JavaScript |
-| [**Website**](https://pacuka.hu) | My personal site with project info & portfolio | HTML / CSS |
-
----
-
-## 📊 GitHub Stats
+<!-- 🌌 PACUKA GitHub Profile README -->
+<h1 align="center">👋 Hey there, I'm <a href="https://pacuka.hu" target="_blank">Pacuka</a></h1>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pacuka&show_icons=true&theme=tokyonight&hide_border=true" height="160px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pacuka&layout=compact&theme=tokyonight&hide_border=true" height="160px"/>
+  <em>Student • Linux Enthusiast • Indie Developer • Translator</em><br>
+  <img src="https://img.shields.io/badge/Linux-Arch%20Linux-1793D1?logo=archlinux&logoColor=white" alt="Arch Linux"/>
+  <img src="https://img.shields.io/badge/Editor-VS%20Code-007ACC?logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Framework-Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker"/>
 </p>
 
 ---
 
-## 🌍 Connect with Me
+### 🚀 About Me
+Hey! I'm **Pacuka**, a student, Linux user, and indie developer from **Hungary 🇭🇺**.  
+I love building open-source tools, customizing Android systems, and setting up efficient home servers.
 
-- 💬 **Telegram:** [t.me/Pacuka](https://t.me/Pacuka)  
-- 📧 **Email:** [pacuka@etik.com](mailto:pacuka@etik.com)  
-- 🌐 **Website:** [pacuka.hu](https://pacuka.hu)  
-- 🐙 **GitHub:** [github.com/Pacuka](https://github.com/Pacuka)
+🧠 **Passions:**
+- Android modding & ROM development  
+- Linux server setups & automation  
+- Creating clean, practical software that just *works*  
+- Translating and improving open-source accessibility  
+
+💻 **I code with:**  
+`Python` • `JavaScript` • `Dart` • `HTML/CSS` • `Bash`
 
 ---
 
-> ⭐ *"Creating things that make everyday computing smoother, one line of code at a time."*
+### ⚙️ Tech Stack
+
+| **Category** | **Tools / Platforms** |
+|---------------|------------------------|
+| 💬 **Languages** | Python, JavaScript, Dart, HTML, CSS, Bash |
+| 🧩 **Frameworks** | Flutter, Node.js |
+| 🐋 **Tools** | Docker, Git, VS Code, Caddy |
+| 🐧 **Systems** | Arch Linux, Android, Debian |
+| 🔧 **Focus Areas** | ROM Development, Server Management, Web Design |
 
 ---
 
+### 🌍 Translation Work
+Besides development, I’m an **active translator and proofreader** for several open-source projects.
+
+I help make software accessible in **Hungarian**, contributing to:
+- 🧩 AdGuard Applications  
+- ⚙️ SD Maid SE  
+- 🌽 Stardew Valley Wiki  
+- 🪄 Modrinth Platform  
+- 🧱 Minecraft & Launcher  
+- 🌊 Subnautica: Nitrox Multiplayer Mod  
+
+> “Good localization is more than translation — it’s communication.”
+
+---
+
+### 🌟 Featured Projects
+
+| Project | Description | Tech |
+|----------|--------------|------|
+| 🚀 [**AlphaDroid**](https://github.com/Pacuka/AlphaDroid) | Custom Android ROM focused on performance, clean UI & stability | Android, Linux |
+| 📬 [**LucaMail-PacalMail**](https://github.com/Pacuka/LucaMail-PacalMail) | (WIP) Modern, cross-platform open-source email client | JavaScript |
+| 🌐 [**Website**](https://pacuka.hu) | My personal site with project info & portfolio | HTML / CSS |
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Pacuka&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Stats" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pacuka&theme=transparent&hide_border=true" alt="GitHub Streak" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pacuka&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" height="130"/>
+</p>
+
+---
+
+### 🌐 Connect with Me
+
+<p align="center">
+  <a href="https://t.me/Pacuka"><img src="https://img.shields.io/badge/Telegram-%40Pacuka-26A5E4?logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="mailto:pacuka@etik.com"><img src="https://img.shields.io/badge/Email-pacuka%40etik.com-D14836?logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://pacuka.hu"><img src="https://img.shields.io/badge/Website-pacuka.hu-0A0A0A?logo=About.me&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/Pacuka"><img src="https://img.shields.io/badge/GitHub-Pacuka-181717?logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+
+---
+
+### 🧭 Quote
+> ⭐ “Creating things that make everyday computing smoother, one line of code at a time.”
+
+---
+
+<p align="center">
+  <sub>🪶 Built with ❤️ by <a href="https://github.com/Pacuka">Pacuka</a> • Inspired by open-source & community power</sub><br>
+  <sub>© 2025 – <a href="https://pacuka.hu">pacuka.hu</a></sub>
+</p>
