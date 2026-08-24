@@ -43,7 +43,7 @@ I love building open-source tools, customizing Android systems, and setting up e
 
 | Project | Description | Tech |
 |----------|--------------|------|
-| 🚀 [**AlphaDroid**](https://github.com/Pacuka/AlphaDroid) | Custom Android ROM focused on performance, clean UI & stability | Android, Linux |
+| 🚀 [**AlphaDroid**](https://alphadroid.org) | Custom Android ROM focused on performance, clean UI & stability | Android, Linux |
 | 🖧 **Autonomous GPON Endpoint** | Custom FTTH/GPON edge-router deployment to completely bypass ISP-locked ONT/gateways via fiber SFP module authentication. | OpenWrt, Banana Pi R4 |
 | 📬 [**LucaMail-PacalMail**](https://github.com/Pacuka/LucaMail-PacalMail) | (WIP) Modern, cross-platform open-source email client | JavaScript |
 | 🌐 [**Website**](https://pacuka.hu) | My personal site with project info & portfolio | HTML / CSS |
