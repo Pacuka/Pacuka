@@ -32,6 +32,7 @@ Egy srác, aki szeret az interneten lenni, fordítani és kódolni. Home lab-ot 
 > [!NOTE]
 > **Fő érdeklődési területek**
 > - 🏠 Self-hosting & Home Lab infrastruktúra - Docker stackek, reverse proxy, hálózati security
+> - 📱 Mobilappok és Linux régi telefonokon - Flutter, postmarketOS-portok
 > - 🖥️ Desktop app fejlesztés - Tauri, Wails, Go, React/TypeScript
 > - 🧩 Reverse engineering & alacsony szintű rendszerprogramozás
 > - 🌐 Nyílt forráskódú szoftverek fordítása és lokalizációja
@@ -42,6 +43,8 @@ Saját szerver **Debian 13**-on, **Caddy + Cloudflare** mögött, Headscale-lel 
 
 ### 🌟 Projektjeim
 
+- **🖋️ [Tinta](https://tinta.pacuka.hu)** - Nem hivatalos e-KRÉTA kliens Androidra és iPhone-ra, böngészőbővítménnyel és Linuxos asztali verzióval *(Flutter, Dart)*
+- **♻️ [Cheip OS](https://github.com/cheipstudio-cmyk/cheip-os)** - Rustban írt OS régi telefonokra mainline Linuxon és postmarketOS-en; a Samsung Galaxy S4-port az én munkám *(Rust, postmarketOS)*
 - **🧳 Worksite** - Fejlesztői directory platform GitHub-integrációval, boarding pass stílusú profilkártyákkal *(React, GitHub API)*
 - **📸 Instlux** - Desktop GUI Instagramhoz, egy Instagram CLI-re épülve *(Tauri, Rust)*
 - **🎵 Spotui** - Nyílt forráskódú Spotify kliens Androidra - aktív kontribútor *(Kotlin, Jetpack Compose)*
@@ -53,7 +56,7 @@ Saját szerver **Debian 13**-on, **Caddy + Cloudflare** mögött, Headscale-lel 
 
 ### 🌍 Fordítói munka
 
-Fejlesztés mellett aktívan **fordítok és lektorálok** több nyílt forráskódú projektet, hogy magyarul is elérhetőek legyenek - AdGuard, SD Maid 2/SE, Stardew Valley Wiki, Modrinth, Minecraft, ente Photos, Sodium, Subnautica: Below Zero Multiplayer.
+Fejlesztés mellett aktívan **fordítok és lektorálok** több nyílt forráskódú projektet, hogy magyarul is elérhetőek legyenek - AdGuard, SD Maid 2/SE, Stardew Valley Wiki, Modrinth, Minecraft, ente Photos, Sodium, Subnautica: Below Zero Multiplayer, Nota DAW.
 
 > *"A jó lokalizáció több mint fordítás - kommunikáció."*
 
@@ -72,6 +75,7 @@ A guy who likes being online, translating, and coding. I run a home lab with my 
 > [!NOTE]
 > **Main interests**
 > - 🏠 Self-hosting & Home Lab infrastructure - Docker stacks, reverse proxies, network security
+> - 📱 Mobile apps & Linux on old phones - Flutter, postmarketOS ports
 > - 🖥️ Desktop app development - Tauri, Wails, Go, React/TypeScript
 > - 🧩 Reverse engineering & low-level systems programming
 > - 🌐 Translating and localizing open-source software
@@ -98,7 +102,7 @@ A guy who likes being online, translating, and coding. I run a home lab with my 
   <img src="https://img.shields.io/badge/Git-0A362F?style=flat-square&logo=git&logoColor=9FE0D3&labelColor=0A362F"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Arch_Linux-2E2F3B?style=flat-square&logo=archlinux&logoColor=C7C5D6&labelColor=2E2F3B"/>
+  <img src="https://img.shields.io/badge/CachyOS-2E2F3B?style=flat-square&logo=linux&logoColor=C7C5D6&labelColor=2E2F3B"/>
   <img src="https://img.shields.io/badge/Debian-2E2F3B?style=flat-square&logo=debian&logoColor=C7C5D6&labelColor=2E2F3B"/>
   <img src="https://img.shields.io/badge/OpenWrt-2E2F3B?style=flat-square&logo=openwrt&logoColor=C7C5D6&labelColor=2E2F3B"/>
   <img src="https://img.shields.io/badge/Android-2E2F3B?style=flat-square&logo=android&logoColor=C7C5D6&labelColor=2E2F3B"/>
@@ -129,6 +133,24 @@ Self-managed server on **Debian 13**, behind **Caddy + Cloudflare**, with Headsc
 ## 🌟 Featured Projects
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+**🖋️ [Tinta](https://tinta.pacuka.hu)**
+Unofficial e-KRÉTA client for Android and iPhone, plus a browser extension and a Linux desktop build
+
+![Flutter](https://img.shields.io/badge/Flutter-2E2F3B?style=flat-square&logo=flutter&logoColor=C7C5D6) ![Dart](https://img.shields.io/badge/Dart-2E2F3B?style=flat-square&logo=dart&logoColor=C7C5D6) [![GitHub](https://img.shields.io/badge/GitHub-2E2F3B?style=flat-square&logo=github&logoColor=C7C5D6)](https://github.com/Pacuka/tinta)
+
+</td>
+<td width="50%" valign="top">
+
+**♻️ [Cheip OS](https://github.com/cheipstudio-cmyk/cheip-os)**
+A Rust OS on mainline Linux and postmarketOS that gives old phones a second life - I'm porting it to the Samsung Galaxy S4
+
+![Rust](https://img.shields.io/badge/Rust-2E2F3B?style=flat-square&logo=rust&logoColor=C7C5D6) ![postmarketOS](https://img.shields.io/badge/postmarketOS-2E2F3B?style=flat-square&logo=postmarketos&logoColor=C7C5D6)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -218,6 +240,7 @@ Besides development, I'm an active **translator and proofreader** for several op
   <img src="https://img.shields.io/badge/ente_Photos-2E2F3B?style=flat-square&labelColor=2E2F3B&color=C7C5D6"/>
   <img src="https://img.shields.io/badge/Sodium-2E2F3B?style=flat-square&labelColor=2E2F3B&color=C7C5D6"/>
   <img src="https://img.shields.io/badge/Subnautica_BZ_Multiplayer-2E2F3B?style=flat-square&labelColor=2E2F3B&color=C7C5D6"/>
+  <img src="https://img.shields.io/badge/Nota_DAW-2E2F3B?style=flat-square&labelColor=2E2F3B&color=C7C5D6"/>
 </p>
 
 <p align="center"><i>"Good localization is more than translation - it's communication."</i></p>
