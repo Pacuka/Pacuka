@@ -45,6 +45,7 @@ Saját szerver **Debian 13**-on, **Caddy + Cloudflare** mögött, Headscale-lel 
 
 - **🖋️ [Tinta](https://tinta.pacuka.hu)** - Nem hivatalos e-KRÉTA kliens Androidra és iPhone-ra, böngészőbővítménnyel és Linuxos asztali verzióval *(Flutter, Dart)*
 - **♻️ [Cheip OS](https://github.com/cheipstudio-cmyk/cheip-os)** - Rustban írt OS régi telefonokra mainline Linuxon és postmarketOS-en; a Samsung Galaxy S4-port az én munkám *(Rust, postmarketOS)*
+- **📷 [Fotoroll](https://github.com/Pacuka/fotoroll)** - Nem hivatalos, natív Linuxos asztali kliens az Immich fotókezelőhöz *(Flutter, Dart)*
 - **🧳 Worksite** - Fejlesztői directory platform GitHub-integrációval, boarding pass stílusú profilkártyákkal *(React, GitHub API)*
 - **📸 Instlux** - Desktop GUI Instagramhoz, egy Instagram CLI-re épülve *(Tauri, Rust)*
 - **🎵 Spotui** - Nyílt forráskódú Spotify kliens Androidra - aktív kontribútor *(Kotlin, Jetpack Compose)*
@@ -154,12 +155,22 @@ A Rust OS on mainline Linux and postmarketOS that gives old phones a second life
 <tr>
 <td width="50%" valign="top">
 
+**📷 [Fotoroll](https://github.com/Pacuka/fotoroll)**
+Native Linux desktop client for Immich (unofficial)
+
+![Flutter](https://img.shields.io/badge/Flutter-2E2F3B?style=flat-square&logo=flutter&logoColor=C7C5D6) ![Dart](https://img.shields.io/badge/Dart-2E2F3B?style=flat-square&logo=dart&logoColor=C7C5D6) ![Immich](https://img.shields.io/badge/Immich-2E2F3B?style=flat-square&logo=immich&logoColor=C7C5D6)
+
+</td>
+<td width="50%" valign="top">
+
 **🧳 Worksite**
 Developer directory platform with GitHub integration, boarding-pass style profile cards
 
 ![React](https://img.shields.io/badge/React-2E2F3B?style=flat-square&logo=react&logoColor=C7C5D6) ![GitHub API](https://img.shields.io/badge/GitHub_API-2E2F3B?style=flat-square&logo=github&logoColor=C7C5D6)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **📸 Instlux**
@@ -168,8 +179,6 @@ Desktop GUI for Instagram, built on top of an Instagram CLI
 ![Tauri](https://img.shields.io/badge/Tauri-2E2F3B?style=flat-square&logo=tauri&logoColor=C7C5D6) ![Rust](https://img.shields.io/badge/Rust-2E2F3B?style=flat-square&logo=rust&logoColor=C7C5D6)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **🎵 [Spotui](https://github.com/Spotui/Spotui)**
@@ -178,6 +187,8 @@ Open-source Spotify client for Android - active contributor (offline caching, Lo
 ![Kotlin](https://img.shields.io/badge/Kotlin-2E2F3B?style=flat-square&logo=kotlin&logoColor=C7C5D6) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-2E2F3B?style=flat-square&logo=jetpackcompose&logoColor=C7C5D6)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **🎶 Spotnee** <sub>*(WIP)*</sub>
@@ -186,8 +197,6 @@ My own fork/rebrand of Spotui
 ![Kotlin](https://img.shields.io/badge/Kotlin-2E2F3B?style=flat-square&logo=kotlin&logoColor=C7C5D6) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-2E2F3B?style=flat-square&logo=jetpackcompose&logoColor=C7C5D6)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **📝 [Firka](https://firka.app)**
@@ -196,6 +205,8 @@ Open-source alternative client for the Hungarian e-Kréta school system
 [![GitHub](https://img.shields.io/badge/GitHub-2E2F3B?style=flat-square&logo=github&logoColor=C7C5D6)](https://github.com/QwIT-Development/firka)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **🚀 [AlphaDroid](https://alphadroid.org)**
@@ -204,8 +215,6 @@ Custom Android ROM focused on performance and a clean UI
 ![Android](https://img.shields.io/badge/Android-2E2F3B?style=flat-square&logo=android&logoColor=C7C5D6) ![Linux](https://img.shields.io/badge/Linux-2E2F3B?style=flat-square&logo=linux&logoColor=C7C5D6)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **🖧 Autonomous GPON Endpoint**
@@ -214,6 +223,8 @@ Custom FTTH/GPON edge-router bypassing ISP-locked ONT/gateways via fiber SFP mod
 ![OpenWrt](https://img.shields.io/badge/OpenWrt-2E2F3B?style=flat-square&logo=openwrt&logoColor=C7C5D6) ![Banana Pi](https://img.shields.io/badge/Banana_Pi_R4-2E2F3B?style=flat-square&logoColor=C7C5D6)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **📬 [LucaMail-PacalMail](https://github.com/Pacuka/LucaMail-PacalMail)** <sub>*(Archived)*</sub>
@@ -222,6 +233,7 @@ Modern, cross-platform open-source email client
 ![JavaScript](https://img.shields.io/badge/JavaScript-2E2F3B?style=flat-square&logo=javascript&logoColor=C7C5D6)
 
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
